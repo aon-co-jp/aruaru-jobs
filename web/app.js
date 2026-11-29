@@ -63,7 +63,7 @@ form.addEventListener("submit", async (e) => {
   resultsEl.innerHTML = "";
 
   try {
-    const resp = await fetch("/aruaru_jobs.v1.Jobs/Search", {
+    const resp = await fetch("/aruaru_jobs.Jobs/Search", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ query }),

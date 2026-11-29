@@ -2,7 +2,7 @@
 //!
 //! 検索自体はaruaru-llm(`aruaru_llm.v1.Llm/SearchRaw`、source=google、aruaru-search
 //! 優先・無制限・APIキー不要)へ薄く委譲する。このサーバー自身は
-//! (1) 静的フロントエンド配信 (2) `POST /aruaru_jobs.v1.Jobs/Search`(Connect の単純呼び出し)での検索プロキシ、
+//! (1) 静的フロントエンド配信 (2) `POST /aruaru_jobs.Jobs/Search`(Connect の単純呼び出し)での検索プロキシ、
 //! の2つだけを行う。各案件カードには「Maid Cafe Programming Schoolで
 //! 開発」ボタンがあり、`vscode://aon-co-jp.maid-cafe-programming-school/
 //! import-job?title=...&url=...&snippet=...` へ飛んで、その案件を
@@ -104,7 +104,7 @@ async fn main() -> std::io::Result<()> {
             get(static_asset("style.css", "text/css; charset=utf-8")),
         )
         .at(
-            "/aruaru_jobs.v1.Jobs/Search",
+            "/aruaru_jobs.Jobs/Search",
             post(open_runo_poem_compat::handler_fn(job_search_handler)),
         )
         .with_cors()
