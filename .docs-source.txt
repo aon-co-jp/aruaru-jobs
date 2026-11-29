@@ -1,3 +1,3 @@
 source: aon-co-jp/aruaru-jobs
-commit: f328fd8b7f6e54c9abbbc21483f877a507c93350
-updated: 2026-11-27T05:56:29Z
+commit: 562d1ac61fa63335040c5e60dcf350feb29fe765
+updated: 2026-11-29T03:29:55Z
